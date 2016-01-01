@@ -51,6 +51,18 @@ During RP GM can adjust any value manually, allowing him and you to come up with
 This should be enough for a Player to start an RP! GM should guide you through the rest.
 If not, this quick-start guide will be expanded, if needed.
 
+### Stats explained a bit further
+So, I already mentioned main stats before:
+* Strength. It mostly influences how hard you hit.
+* Dexterity. This stat is your chance to hit your opponent. If your dexterity is higher than your opponents - you are more likely to hit him. If lower - you will miss more often.
+* Endurance. The higher your endurance, the less damage you get from hits.
+* Luck. The higher your luck against your opponent's, the more likely you to get higher Dice roll values.
+
+There are also 4 main attributes, 'Pools':
+* Health. Self-explanatory. Your health. Goes below 0 - you're finished. You can consider it KO or death depending on your RP preferences.
+* Stamina. For now it is only used in formulas. By default it influences **Attack Action**, lowering your damage if you have lower stamina. It is also used in **Molest** action, a character with lower stamina is easier to force to cum. And it is used in Fuck action, same result. Lower stamina = cum faster.
+* Consciousness. If it drops to 0 you are KOed. For now it is up to GM and you to decide how it should get back to 100, to allow you to wake up. You can create an action which will randomly try to wake you up.
+* Arousal. If it reaches 100 you should cum. Otherwise - up you how you want to RP it. You can, for example, skip 1-2 moves after you came.
 
 Example of GMH output:
 
