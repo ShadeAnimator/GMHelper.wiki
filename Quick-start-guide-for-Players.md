@@ -9,7 +9,7 @@ His job is to input all the data into GMH GUI, get Players' commands from chat, 
 ## Players
 Player is a person who is playing, writing RP posts, and requesting actions made by Player's character to be evaluated with the software.
 
-**As a Player you don't bother yourself with doing anything directly to the software! All you do, is write your posts as usual, and ask GM do perform one or another action for your character. Like "Attack" or "Skip", etc.**
+**As a Player you don't bother yourself with doing anything directly to the software! All you do, is write your posts as usual, and ask GM do perform one or another action for your character. Like "Attack" or "Skip", etc. It is almost the same as if you'd use regular /1d20 dice, just instead of typing this command, you tell your GM which action you'd like to perform.**
 
 Player can tell GM his char's initial stats, items, name, etc.
 
