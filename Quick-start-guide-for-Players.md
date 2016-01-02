@@ -70,6 +70,14 @@ There are also 4 main attributes, 'Pools':
 * Consciousness. If it drops to 0 you are KOed. For now it is up to GM and you to decide how it should get back to 100, to allow you to wake up. You can create an action which will randomly try to wake you up.
 * Arousal. If it reaches 100 you should cum. Otherwise - up you how you want to RP it. You can, for example, skip 1-2 moves after you came.
 
+## Default RP length.
+
+Using default preset of actions and 20 points for both characters (or 20 for sub and 25-30 for dom), highly depending on your stats, usually it takes around:
+
+4-7 Attack rolls to bring your opponent's Health down to 0 or below.
+3-4 Rape\Fuck rolls to cum
+5-6 Molest rolls to force someone to cum
+
 Example of GMH output:
 
 `[b]Drako ==> Jessica`
