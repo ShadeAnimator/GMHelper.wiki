@@ -1,6 +1,10 @@
 This page contains quick-start information for Players.
 
 When RPing with this software, there are Players and GM, or Game Master, or you can call him as you wish.
+***
+**As a Player you don't bother yourself with doing anything directly to the software! All you do, is write your posts as usual, and ask GM do perform one or another action for your character. Like "Attack" or "Skip", etc. It is almost the same as if you'd use regular /1d20 dice, just instead of typing this command, you tell your GM which action you'd like to perform.**
+***
+
 
 ## GM
 GM can be one of Players or a separate person. GM is a person who is using the software (from now on - GMH, for GameMaster Helper) on his end.
